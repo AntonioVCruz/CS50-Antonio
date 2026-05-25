@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: slow running time with it's Omaga significantly faster than it's Big O
+
+sort2 uses: merge sort
+
+How do you know?: fast running time with similar Big O and Omega
+
+sort3 uses: selection sort
+
+How do you know?: slow running time with similar Big O and Omega
